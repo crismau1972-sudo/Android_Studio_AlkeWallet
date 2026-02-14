@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base theme Alke Wallet -->
+    <style name="Theme.BilleteraVirtual" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/alke_celeste</item>
+        <item name="colorOnPrimary">@color/alke_blanco</item>
+        <item name="colorPrimaryContainer">@color/alke_azul</item>
+        <item name="colorOnPrimaryContainer">@color/alke_blanco</item>
+        <item name="colorSecondary">@color/alke_verde</item>
+        <item name="colorOnSecondary">@color/alke_blanco</item>
+        <item name="android:statusBarColor">@color/alke_celeste</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Splash sin ActionBar + Fullscreen -->
+    <style name="Theme.BilleteraVirtual.NoActionBar" parent="Theme.BilleteraVirtual">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

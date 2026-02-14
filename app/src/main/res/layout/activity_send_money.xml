@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/alke_blanco"
+    android:padding="16dp">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/alke_celeste"
+        android:padding="16dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="←"
+            android:textSize="24sp"
+            android:textColor="@color/alke_blanco"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Enviar dinero"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/alke_blanco"
+            android:gravity="center" />
+
+    </LinearLayout>
+
+    <!-- RECEPTOR -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Destinatario"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/alke_gris_oscuro"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="24dp" />
+
+    <EditText
+        android:id="@+id/etReceptor"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_margin="20dp"
+        android:hint="Email o nombre del receptor"
+        android:inputType="textEmailAddress"
+        android:background="@drawable/edittext_border_celeste"
+        android:padding="16dp" />
+
+    <!-- MONTO -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cantidad a enviar"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/alke_gris_oscuro"
+        android:layout_marginStart="20dp" />
+
+    <EditText
+        android:id="@+id/etMonto"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_margin="20dp"
+        android:hint="$ 0.00"
+        android:inputType="numberDecimal"
+        android:background="@drawable/edittext_border_celeste"
+        android:padding="16dp" />
+
+    <!-- NOTA (opcional) -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nota (opcional)"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/alke_gris_oscuro"
+        android:layout_marginStart="20dp" />
+
+    <EditText
+        android:id="@+id/etNota"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_margin="20dp"
+        android:hint="Escribe una nota..."
+        android:background="@drawable/edittext_border_gris"
+        android:padding="16dp" />
+
+    <!-- BOTÓN -->
+    <Button
+        android:id="@+id/btnEnviarDinero"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_margin="24dp"
+        android:text="Enviar dinero"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/alke_blanco"
+        android:backgroundTint="@color/alke_celeste" />
+
+</LinearLayout>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Alke Wallet</string>
+    <string name="app_subtitle">Billetera Digital</string>
+
+    <!-- Login -->
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="email_hint">Correo electrónico</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="login_button">Ingresar</string>
+    <string name="signup_link">Crear cuenta</string>
+
+    <!-- Home -->
+    <string name="home_title">Inicio</string>
+    <string name="balance_label">Saldo disponible</string>
+    <string name="send_money">Enviar dinero</string>
+    <string name="receive_money">Recibir dinero</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Perfil</string>
+    <string name="current_balance">Saldo actual</string>
+    <string name="edit_profile">Editar perfil</string>
+
+    <!-- Send -->
+    <string name="send_title">Enviar Dinero</string>
+    <string name="amount_hint">Monto</string>
+    <string name="recipient_hint">Receptor</string>
+    <string name="btn_send">Enviar</string>
+
+    <!-- Request -->
+    <string name="request_title">Solicitar Dinero</string>
+    <string name="request_amount_hint">Monto a solicitar</string>
+    <string name="sender_hint">Emisor</string>
+    <string name="btn_request">Solicitar</string>
+</resources>

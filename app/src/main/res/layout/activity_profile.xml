@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/alke_blanco">
+
+    <!-- Header con botón volver -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/alke_gris"
+        android:padding="16dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/btnBackProfile"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="←"
+            android:textSize="24sp"
+            android:textColor="@color/alke_blanco"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="8dp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/profile_title"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/alke_blanco"
+            android:gravity="center" />
+
+        <!-- Espacio vacío para centrar título -->
+        <View
+            android:layout_width="40dp"
+            android:layout_height="40dp" />
+
+    </LinearLayout>
+
+    <!-- Avatar -->
+    <TextView
+        android:id="@+id/profileAvatar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="👤"
+        android:textSize="64sp"
+        android:layout_gravity="center"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Nombre -->
+    <TextView
+        android:id="@+id/profileName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Usuario"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/alke_gris_oscuro"
+        android:layout_gravity="center" />
+
+    <!-- Email -->
+    <TextView
+        android:id="@+id/profileEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="email@alke.com"
+        android:textSize="14sp"
+        android:textColor="@color/alke_gris"
+        android:layout_gravity="center"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Saldo -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/alke_gris_claro"
+        android:padding="16dp"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/current_balance"
+            android:textSize="12sp"
+            android:textColor="@color/alke_gris" />
+
+        <TextView
+            android:id="@+id/profileBalance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="$0.00"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/alke_celeste" />
+
+    </LinearLayout>
+
+    <!-- Botón editar perfil -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/editProfileButton"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/edit_profile"
+        android:textColor="@color/alke_blanco"
+        android:layout_margin="16dp"
+        app:backgroundTint="@color/alke_celeste"
+        app:cornerRadius="8dp" />
+
+    <!-- Botón volver -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnVolverHome"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Volver al Inicio"
+        android:textColor="@color/alke_celeste"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        app:backgroundTint="@android:color/transparent"
+        app:strokeColor="@color/alke_celeste"
+        app:strokeWidth="1dp"
+        app:cornerRadius="8dp" />
+
+</LinearLayout>
